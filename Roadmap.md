@@ -2,7 +2,7 @@ Here's an attempt at roadmap for Merlin.
 
 # Tutorials
 
-At some point, we might extend the stuff on <speech.zone> to be more general.
+At some point, we might extend the stuff on [speech.zone] to be more general.
 
 ## Using your own data, in English
 
