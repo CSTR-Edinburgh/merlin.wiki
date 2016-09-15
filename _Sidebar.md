@@ -1,0 +1,1 @@
+![CSTR logo](http://www.cstr.ed.ac.uk/images/cstr3.png)
