@@ -1,5 +1,17 @@
 Here's an attempt at roadmap for Merlin.
 
+# Tutorials
+
+At some point, we might extend the stuff on <speech.zone> to be more general.
+
+## Using your own data, in English
+
+Can be mostly handled by describing how to modify an existing recipe
+
+## Using another language
+
+Will need to wait for Ossian to go on to GitHub, then add recipes to that, not Merlin.
+
 # Recipes
 
 ## Blizzard Challenge benchmark systems
