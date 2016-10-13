@@ -13,9 +13,9 @@ https://github.com/CSTR-Edinburgh/merlin/blob/master/misc/scripts/vocoder/world/
 
 You have to configure the paths to the audio directory and output feature directory. Also, set sampling frequency as per the database you use.
 
-3. To derive labels, use alignment scripts provided below:
-a) state_align - https://github.com/CSTR-Edinburgh/merlin/tree/master/misc/scripts/alignment/state_align
-b) phone_align - https://github.com/CSTR-Edinburgh/merlin/tree/master/misc/scripts/alignment/phone_align
+3. To derive labels, use alignment scripts provided below:  
+a) state_align - https://github.com/CSTR-Edinburgh/merlin/tree/master/misc/scripts/alignment/state_align  
+b) phone_align - https://github.com/CSTR-Edinburgh/merlin/tree/master/misc/scripts/alignment/phone_align  
 
 Model building
 --------------
