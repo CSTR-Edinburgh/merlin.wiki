@@ -4,6 +4,8 @@ Here's an attempt at roadmap for Merlin.
 
 At some point, we might extend the stuff on [speech.zone](http://www.speech.zone/exercises/build-your-own-dnn-voice/) to be more general.
 
+In the meantime, if you are coming to Interspeech 2017, then please come to [our tutorial](http://www.interspeech2017.org/program/tutorial-descriptions/)!
+
 ## Using your own data, in English
 
 Can be mostly handled by describing how to modify an existing recipe
